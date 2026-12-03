@@ -38,7 +38,7 @@ internal static class FluentDesign {
  }
  // States overlay the fill rather than fading the text. The inner ring stays within layout.
  internal static ControlTemplate ButtonTemplate()=> (ControlTemplate)XamlReader.Parse("""
- <ControlTemplate xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" TargetType="Button">
+ <ControlTemplate xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" TargetType="ButtonBase">
   <Grid>
    <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="4"/>
    <Border x:Name="State" Background="{TemplateBinding Foreground}" Opacity="0" CornerRadius="4" IsHitTestVisible="False"/>

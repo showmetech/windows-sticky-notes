@@ -1,3 +1,11 @@
+# SMT Sticky Notes 1.6.4
+
+- Comandos de alternância da nota (Fixar, Negrito, Itálico e Lista com marcadores) agora usam controles nativos de alternância (ToggleButton / TogglePattern), informando corretamente estados ligado, desligado e misto (Indeterminate) para leitores de tela, preservando visual Fluent 2 e contraste.
+- Aviso de erro ao salvar passa a ser região ativa acessível (Assertive) com texto dinâmico exposto no nome acessível (GetName), criação garantida do peer de automação no primeiro evento e acesso por teclado; salvamentos normais continuam silenciosos.
+- Tela Google nas Configurações separa a identidade da conta conectada em linha dedicada sem repetir o e-mail no texto de status, preservando nomes acessíveis dinâmicos e região ativa discreta (Polite).
+- Ajuda de atalhos nas Configurações esclarece o contexto de Ctrl+Shift+O (no widget) e inclui Ctrl+S para salvar nota.
+- Notas, formatação, cores, identidade de pacote Store/bandeja e conta Google existentes permanecem inalterados.
+
 # 1.6.3
 
 - Preserva tamanho e posição normais das notas ao minimizar pelo Windows ou encerrar o aplicativo; notificações temporárias de janela não substituem as dimensões salvas.
